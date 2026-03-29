@@ -1,16 +1,16 @@
-# ⛺ Tent Rental Service System  
+# Tent Rental Service System  
 Doa Ibu Rent Ulujami, Jakarta Selatan
 
 ---
 
-## 📌 Overview
+## Overview
 This project focuses on digitizing the tent rental service process at Doa Ibu Rent, which was previously managed manually.
 
 The system is designed to simplify booking, inventory tracking, and transaction management to improve efficiency and reduce operational errors.
 
 ---
 
-## 🎯 Key Features
+## Key Features
 - Tent & Equipment Management  
 - Customer Data Management  
 - Rental Booking System  
@@ -19,7 +19,7 @@ The system is designed to simplify booking, inventory tracking, and transaction 
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 ```
 tent-rental-system/
 │
@@ -39,12 +39,12 @@ tent-rental-system/
 
 ---
 
-## 📄 Documentation
+## Documentation
 Available in `/docs` and `/design` folders
 
 ---
 
-## 🧑‍💻 My Role
+## My Role
 As an IT Business Analyst, I was responsible for:
 
 - Requirements gathering  
